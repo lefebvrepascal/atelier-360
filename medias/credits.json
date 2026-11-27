@@ -1,0 +1,795 @@
+{
+ "t100": {
+  "q": "Rotary dial telephone",
+  "file": "Telefon BW 2012-02-18 13-44-32.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold Werner\">Berthold Werner</a>"
+ },
+ "t101": {
+  "q": "Nokia 3310",
+  "file": "Nokia 3310 grey front (tidied and enhanced).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Multicherry\" title=\"User:Multicherry\">Multicherry</a>"
+ },
+ "t102": {
+  "q": "First iPhone 2007",
+  "file": "First iPhone Macworld 2007 DSCF1286.agr.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:ArnoldReinhold\" title=\"User:ArnoldReinhold\">ArnoldReinhold</a>"
+ },
+ "t103": {
+  "q": "Draisienne Drais 1817",
+  "file": "Collections Musée National du Sport. Collections Instruments et matériels. Draisienne-vélocipède - btv1b10950016s (1 of 2).jpg",
+  "license": "Public domain",
+  "artist": "<div class=\"fn value\">\nDrais von Sauerbronn, Karl Friedrich (1785-1851). Concepteur</div>"
+ },
+ "t104": {
+  "q": "Penny-farthing bicycle",
+  "file": "Clustered Spires High-wheel bicycle race 2023 MD12.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Acroterion\" title=\"User:Acroterion\">Acroterion</a>"
+ },
+ "t105": {
+  "q": "Electric bicycle",
+  "file": "Jump Electric Bicycle by Uber in Munich.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Nikolay_Komarov\" title=\"User:Nikolay Komarov\">Nikolay Komarov</a>"
+ },
+ "t106": {
+  "q": "Hair dryer",
+  "file": "HITACHI HAIR DRYER HD-1650.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen"
+ },
+ "t107": {
+  "q": "Electric kettle",
+  "file": "2023 Czajnik elektryczny N'OVEEN.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>"
+ },
+ "t109": {
+  "q": "Vacuum cleaner",
+  "file": "RCA ’808’ Power Vacuum Tube.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E6%B1%A0%E7%94%B0%E6%AD%A3%E6%A8%B9\" title=\"User:池田正樹\">池田正樹</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:%E6%B1%A0%E7%94%B0%E6%AD%A3%E6%A8%B9\" title"
+ },
+ "t110": {
+  "q": "Electric toothbrush",
+  "file": "2024 Szczoteczka do zębów Oral-B Pro 3 3000 (2).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>"
+ },
+ "t111": {
+  "q": "Washing machine",
+  "file": "Drum of a washing machine (Bosch Maxx WFO 2440).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a>"
+ },
+ "t112": {
+  "q": "Portable radio transistor 1960s",
+  "file": "Vintage Roberts Portable Transistor Radio, Model R500, Multi-Band - MW-LW-SW, 7 Transistors, Made In Great Britain, Circa 1963 (13223462353).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/51764518@N02\">Joe Haupt</a> from USA"
+ },
+ "t113": {
+  "q": "Walkman Sony TPS-L2",
+  "file": "Original Sony Walkman TPS-L2.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Binarysequence\" title=\"User:Binarysequence\">Binarysequence</a>"
+ },
+ "t114": {
+  "q": "Gramophone",
+  "file": "Edison and phonograph edit2.jpg",
+  "license": "Public domain",
+  "artist": "Levin C. Handy (per <a rel=\"nofollow\" class=\"external free\" href=\"http://hdl.loc.gov/loc.pnp/cwpbh.04326\">http://hdl.loc.gov/loc.pnp/cwpbh.04326</a>)"
+ },
+ "t115": {
+  "q": "Bluetooth speaker",
+  "file": "JBL Flip 3 bluetooth speaker (DSCF2653).jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Trougnouf\" title=\"User:Trougnouf\">Trougnouf</a>"
+ },
+ "t200": {
+  "q": "Repair café",
+  "file": "Repair Cafe by Ilvy Njiokiktjien.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q2407403\" class=\"extiw\" title=\"d:Q2407403\"><span title=\"Dutch photographer\">Ilvy Njiokiktjien</span></a></bdi>"
+ },
+ "t201": {
+  "q": "Energy label EU refrigerator",
+  "file": "Refrigerator new label.jpg",
+  "license": "Copyrighted free use",
+  "artist": "European Comission"
+ },
+ "t204": {
+  "q": "Recycling sorting center",
+  "file": "Sorted waste containers in Derendingen.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Gestumblindi\" title=\"User:Gestumblindi\">Gestumblindi</a>"
+ },
+ "t205": {
+  "q": "Aluminium can recycling",
+  "file": "Recyclable finnish aluminium can.jpg",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Fourteenzerozero&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fourteenzerozero (page does not exist)\">Fourteenzerozero</a>"
+ },
+ "t206": {
+  "q": "Wood planks",
+  "file": "Weatherworn planks on top of wooden table.jpg",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:W.carter\" title=\"User:W.carter\">W.carter</a>"
+ },
+ "t207": {
+  "q": "Plastic granules",
+  "file": "Uncolored plastic granules.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rohini\" title=\"User:Rohini\">Rohini</a>"
+ },
+ "t208": {
+  "q": "Steel beams",
+  "file": "Art installation with steel beams, Avenida dos Oceanos, Parque das Nações, Lisbon, Portugal julesvernex2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Julesvernex2\" title=\"User:Julesvernex2\">Jules Verne Times Two</a>"
+ },
+ "t209": {
+  "q": "Glass bottles recycling",
+  "file": "Recycling 004 2024 10 23.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<b><a href=\"//commons.wikimedia.org/wiki/User:F._Riedelio\" title=\"User:F. Riedelio\">Friedrich Haag</a></b>"
+ },
+ "t210": {
+  "q": "Fairphone",
+  "file": "Fairphone 2 (25250139694) (cropped).jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/60295192@N08\">Fairphone</a>"
+ },
+ "t211": {
+  "q": "Solar charger",
+  "file": "Joos-santacruz.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Moonx&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Moonx (page does not exist)\">Paul Komarek</a>"
+ },
+ "t212": {
+  "q": "Cotton field",
+  "file": "Cotton harvest in Xinjiang.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Azonesa\" title=\"User:Azonesa\">Azonesa</a>"
+ },
+ "t213": {
+  "q": "Smartphone recycling",
+  "file": "SwcDSC07189 03.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Tduk\" title=\"User:Tduk\">Alex Lozupone</a>"
+ },
+ "t214": {
+  "q": "Electronic waste recycling",
+  "file": "Electronic junk separation in view of recycling 7.jpg",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Syced\" title=\"User:Syced\">Syced</a>"
+ },
+ "t215": {
+  "q": "Bamboo bicycle",
+  "file": "Cyclingworld Europe 2024, Meerbusch (P1170814).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:MB-one\" title=\"User:MB-one\">Matti Blume</a>"
+ },
+ "t300": {
+  "q": "Electric scooter",
+  "file": "2016-11-20 01 Mini Crosser X-CAB mobility electric scooter - Norway.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:GRDN711\" title=\"User:GRDN711\">Gordon Leggett</a>"
+ },
+ "t301": {
+  "q": "Electric bicycle motor hub",
+  "file": "Electric bicycle with front motor.jpg",
+  "license": "Public domain",
+  "artist": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>"
+ },
+ "t302": {
+  "q": "Lithium-ion battery pack",
+  "file": "Counterfeit Samsung 12V 50000mAh Lithium-ion battery.png",
+  "license": "CC BY 3.0",
+  "artist": "Michael Brooks"
+ },
+ "t303": {
+  "q": "Electric motor cutaway",
+  "file": "Audi electric motor control, Paris Motor Show 2018, Paris (1Y7A1113).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:MB-one\" title=\"User:MB-one\">Matti Blume</a>"
+ },
+ "t304": {
+  "q": "Bicycle chain sprocket",
+  "file": "Kettenblatt.jpg",
+  "license": "GFDL 1.2",
+  "artist": "Ralf Roletschek (<a href=\"//commons.wikimedia.org/wiki/User:Marcela\" class=\"mw-redirect\" title=\"User:Marcela\">User:Marcela</a>)"
+ },
+ "t305": {
+  "q": "Gear train",
+  "file": "NonSynchronousGearBoxSF.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:StationNT5Bmedia&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:StationNT5Bmedia (page does not exist)\">StationNT5Bmedia</a>"
+ },
+ "t306": {
+  "q": "Timing belt pulley",
+  "file": "Toothed rubber timing belt.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Logansenf&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Logansenf (page does not exist)\">Logansenf</a>"
+ },
+ "t307": {
+  "q": "Pneumatic cylinder",
+  "file": "A pneumatic cylinder (Max. press 1.0MPa).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jonashtand\" title=\"User:Jonashtand\">Jonashtand</a>"
+ },
+ "t308": {
+  "q": "Light switch",
+  "file": "Switches 20201003 110916.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ka23_13\" title=\"User:Ka23 13\">Ka23 13</a>"
+ },
+ "t309": {
+  "q": "Relay electromechanical",
+  "file": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q108103612\" class=\"extiw\" title=\"d:Q108103612\"><span title=\"Wikipedian and OpenStreetMap mapper from Cologne, Open Data activist\">Raimond Spekking</span></a"
+ },
+ "t310": {
+  "q": "Dynamo bicycle",
+  "file": "Bicycle dynamo and light.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Zunter\" title=\"User:Zunter\">Santeri Viinamäki</a>"
+ },
+ "t311": {
+  "q": "LED lamp",
+  "file": "LED bulbs.jpg",
+  "license": "CC BY 3.0",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Geoffrey.landis\" class=\"extiw\" title=\"wikipedia:User:Geoffrey.landis\">Geoffrey.landis</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"w"
+ },
+ "t312": {
+  "q": "Electric radiator",
+  "file": "White electric radiator.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Zunter\" title=\"User:Zunter\">Santeri Viinamäki</a>"
+ },
+ "t313": {
+  "q": "Solar panel",
+  "file": "Paneles solares en Cariñena, España, 2015-01-08, DD 09-12 PAN.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>"
+ },
+ "t314": {
+  "q": "Wind turbine nacelle",
+  "file": "Nacelle of Wind Turbine 01.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"https://ja.wikipedia.org/wiki/user:%CE%A364\" class=\"extiw\" title=\"ja:user:Σ64\">Σ64</a>"
+ },
+ "t315": {
+  "q": "Car alternator",
+  "file": "Toyota Wish Alternator failure.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Danielrayyan09\" title=\"User:Danielrayyan09\">Danielrayyan09</a>"
+ },
+ "t400": {
+  "q": "Automatic door sensor",
+  "file": "Kooltech Automatic Minibar 40liter.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Kooltech\" class=\"extiw\" title=\"wikipedia:User:Kooltech\">Kooltech</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wi"
+ },
+ "t401": {
+  "q": "Motion sensor PIR",
+  "file": "PIR Motion Sensor-Sensinova (SN-PR11).png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Versatile Techno"
+ },
+ "t402": {
+  "q": "Thermostat digital",
+  "file": "Digital thermostat wall.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>"
+ },
+ "t403": {
+  "q": "Arduino Uno",
+  "file": "Arduino Uno - R3.jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/41898857@N04\">SparkFun Electronics</a> from Boulder, USA"
+ },
+ "t404": {
+  "q": "BBC micro:bit",
+  "file": "BBC micro bit v2.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:SimonWaldherr\" title=\"User:SimonWaldherr\">SimonWaldherr</a>"
+ },
+ "t405": {
+  "q": "Raspberry Pi",
+  "file": "Raspberry Pi 4 Model B - Side.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Laserlicht\" title=\"User:Laserlicht\">Laserlicht</a>"
+ },
+ "t406": {
+  "q": "Ultrasonic sensor HC-SR04",
+  "file": "SparkFun HC-SR04 Ultrasonic-Sensor 13959-01a.jpg",
+  "license": "CC BY 2.0",
+  "artist": "SparkFun"
+ },
+ "t407": {
+  "q": "Light dependent resistor",
+  "file": "Photoresistor with orange background-7536.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q108103612\" class=\"extiw\" title=\"d:Q108103612\"><span title=\"Wikipedian and OpenStreetMap mapper from Cologne, Open Data activist\">Raimond Spekking</span></a"
+ },
+ "t408": {
+  "q": "Push button",
+  "file": "Push button to change (25312).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rhododendrites\" title=\"User:Rhododendrites\">Rhododendrites</a>"
+ },
+ "t409": {
+  "q": "Touchscreen",
+  "file": "Hear Music touchscreen.jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/54453489@N00\">Thomas Duesing</a> from Austin, TX, USA (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/"
+ },
+ "t410": {
+  "q": "Robot vacuum cleaner",
+  "file": "Robot vacuum cleaner concept study 1994.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:TiHa&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:TiHa (page does not exist)\">TiHa</a>"
+ },
+ "t411": {
+  "q": "Automatic gate",
+  "file": "Sliding electric gate-001.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:NJR_ZA\" title=\"User:NJR ZA\">NJR ZA</a>"
+ },
+ "t412": {
+  "q": "Traffic light",
+  "file": "Flashing yellow traffic light 3086.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Well-Informed_Optimist\" title=\"User:Well-Informed Optimist\">Well-Informed Optimist</a>"
+ },
+ "t413": {
+  "q": "Smoke detector",
+  "file": "Балхаш-9, датчик дыма.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>"
+ },
+ "t414": {
+  "q": "Temperature sensor",
+  "file": "Maxdetect Humidity and Temperature Sensor - RHT03 10167.jpg",
+  "license": "CC BY 2.0",
+  "artist": "SparkFun"
+ },
+ "t415": {
+  "q": "Servo motor",
+  "file": "Servo motor drive.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Avaruusromu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Avaruusromu (page does not exist)\">Tero Kontkanen</a>"
+ },
+ "t500": {
+  "q": "Network switch",
+  "file": "Netgear Gigabit Switch 5-port.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:LivingShadow\" title=\"User:LivingShadow\">Simon A. Eugster</a>"
+ },
+ "t501": {
+  "q": "Wi-Fi router",
+  "file": "ASUS Wi-Fi ROUTER TUF 6500.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Dinkun_Chen\" title=\"User:Dinkun Chen\">Dinkun Chen</a>"
+ },
+ "t502": {
+  "q": "Ethernet cable RJ45",
+  "file": "RJ45 Ethernet Cable.jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/57634952@N00\">Khairil Yusof</a> from Malaysia"
+ },
+ "t503": {
+  "q": "Server room",
+  "file": "139 Server Room 01.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q56173187\" class=\"extiw\" title=\"d:Q56173187\"><span title=\"Independent filmmaker, travel writer, photographer, and blogger\">Indrajit Das</span></a></bdi>"
+ },
+ "t504": {
+  "q": "Data center",
+  "file": "Virginia Tech - data center.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Christopher Bowns"
+ },
+ "t505": {
+  "q": "Submarine communications cable",
+  "file": "Landing of the submarine cable, Port Darwin, 7 November 1871(GN01968).jpg",
+  "license": "CC0",
+  "artist": "<div class=\"fn value\">\nState Government Photographer</div>"
+ },
+ "t506": {
+  "q": "Fiber optic cable",
+  "file": "Optical fiber cable-01ASD.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Asurnipal\" title=\"User:Asurnipal\">Asurnipal</a>"
+ },
+ "t507": {
+  "q": "Laptop",
+  "file": "IBM Thinkpad R51.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<p>André Karwath aka <a href=\"//commons.wikimedia.org/wiki/User:Aka\" title=\"User:Aka\">Aka</a>\n</p>"
+ },
+ "t509": {
+  "q": "ARPANET map 1977",
+  "file": "Arpanet logical map, march 1977.png",
+  "license": "Public domain",
+  "artist": "ARPANET"
+ },
+ "t510": {
+  "q": "Antenna 4G",
+  "file": "Antenas 4G e 5G.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:EmersonAngeloBR&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:EmersonAngeloBR (page does not exist)\">EmersonAngeloBR</a>"
+ },
+ "t511": {
+  "q": "Livebox",
+  "file": "Livebox 6 - Devant & Coté droit - IMG 0056.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Poudou99\" title=\"User:Poudou99\">Poudou99</a>"
+ },
+ "t512": {
+  "q": "Patch panel",
+  "file": "Trompeter JSI-52 Patch Panel.jpeg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Z22\" title=\"User:Z22\">Z22</a>"
+ },
+ "t513": {
+  "q": "Smartphone",
+  "file": "Smartphone display screen.jpg",
+  "license": "CC0",
+  "artist": "Skitterphoto"
+ },
+ "t514": {
+  "q": "Optical fiber connector",
+  "file": "FiberCoupling.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:D%C3%A9mosth%C3%A8ne\" title=\"User:Démosthène\">Eric Magnan</a>"
+ },
+ "t515": {
+  "q": "Cell tower",
+  "file": "Cell Tower Ciudad del Carmen2020.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Cvmontuy\" title=\"User:Cvmontuy\">Cvmontuy</a>"
+ },
+ "t600": {
+  "q": "Hard disk drive opened",
+  "file": "Laptop-hard-drive-exposed.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Evan-Amos\" title=\"User:Evan-Amos\">Evan-Amos</a>"
+ },
+ "t601": {
+  "q": "USB flash drive",
+  "file": "2023 Pendrive'y Verbatim Store ‘n’ Click 16 GB (1).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>"
+ },
+ "t602": {
+  "q": "Punched card",
+  "file": "IBM card box closed.agr.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:ArnoldReinhold\" title=\"User:ArnoldReinhold\">ArnoldReinhold</a>"
+ },
+ "t603": {
+  "q": "Floppy disk",
+  "file": "2023 Dyskietki Verbatim DataLifePlus.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>"
+ },
+ "t604": {
+  "q": "SSD",
+  "file": "2017 Dysk SSD Plextor M8Pe(Y) 256GB.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>"
+ },
+ "t605": {
+  "q": "Data center Google",
+  "file": "Google data center.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lambtron\" title=\"User:Lambtron\">Lambtron</a>"
+ },
+ "t606": {
+  "q": "Padlock",
+  "file": "Love padlocks on the Butchers' Bridge (Ljubljana).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a>"
+ },
+ "t607": {
+  "q": "Password",
+  "file": "The Password Game screenshot.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Neal_Agarwal\" class=\"extiw\" title=\"w:en:Neal Agarwal\"><span title=\"video game and web developer\">Neal Agarwal</span></a></bdi>"
+ },
+ "t608": {
+  "q": "Cyber security",
+  "file": "National Cyber Security Centre (United Kingdom) building in London.png",
+  "license": "OGL 3",
+  "artist": "uk gov"
+ },
+ "t609": {
+  "q": "Copyright symbol",
+  "file": "Kisspng-copyright-symbol-all-rights-reserved-registered-tr-symbol-of-email-5b5e8b81e2def4.1959760215329227539293.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:1esha_76&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:1esha 76 (page does not exist)\">1esha 76</a>"
+ },
+ "t610": {
+  "q": "Creative Commons logo",
+  "file": "Discussing Creative Commons licensing in Khmer.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Alixos\" title=\"User:Alixos\">Cobi</a>"
+ },
+ "t611": {
+  "q": "Robot humanoid",
+  "file": "Ameca Generation 1.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Willy_Jackson\" title=\"User:Willy Jackson\">Willy Jackson</a>"
+ },
+ "t612": {
+  "q": "Self-driving car",
+  "file": "Waymo self-driving car front view.gk.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Grendelkhan\" title=\"User:Grendelkhan\">Grendelkhan</a>"
+ },
+ "t613": {
+  "q": "Facial recognition",
+  "file": "Demonstration of facial recognition software.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Pete Woodhead"
+ },
+ "t614": {
+  "q": "ChatGPT screenshot",
+  "file": "ChatGPT response screenshot 1.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Abdallah_zeadnh&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Abdallah zeadnh (page does not exist)\">Abdallah zeadnh</a>"
+ },
+ "t615": {
+  "q": "Neural network diagram",
+  "file": "Simplified neural network model example.png",
+  "license": "CC0",
+  "artist": "<figure typeof=\"mw:File/Thumb\"><a href=\"//commons.wikimedia.org/wiki/File:Mikael_H%C3%A4ggstr%C3%B6m_at_pathology_in_2019_(crop).jpg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/"
+ },
+ "t700": {
+  "q": "Laser cutter",
+  "file": "Library laser cutter.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mbrickn\" title=\"User:Mbrickn\">Mbrickn</a>"
+ },
+ "t701": {
+  "q": "3D printer",
+  "file": "Imprimante 3D.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Adoscam\" title=\"User:Adoscam\">Adoscam</a>"
+ },
+ "t702": {
+  "q": "Fablab",
+  "file": "Ciudadanos en FabLAB de LABNL.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ricardo Burnes / LABNL Lab Cultural Ciudadano (Citizen Cultural Lab Nuevo León, Mexico)"
+ },
+ "t703": {
+  "q": "CNC milling machine",
+  "file": "CNC milling machine.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Impressionmanufacturer&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Impressionmanufacturer (page does not exist)\">Impressionmanufactur"
+ },
+ "t705": {
+  "q": "Sketch technical drawing",
+  "file": "Vooraanzicht met maatvoering van ontwerp eigen wandmeubel, 1983.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Marcel Douwe Dekker"
+ },
+ "t706": {
+  "q": "Prototype cardboard",
+  "file": "PirateBox Cardboard Prototype (15280066829).jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37996646802@N01\">cogdogblog</a>"
+ },
+ "t707": {
+  "q": "Lathe",
+  "file": "HwacheonCentreLathe 460x1000.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Graibeard\" title=\"User:Graibeard\">Glenn McKechnie</a>"
+ },
+ "t708": {
+  "q": "Soldering iron",
+  "file": "Soldering Iron Stand made with China clay -2 (cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Suyash.dwivedi\" title=\"User:Suyash.dwivedi\">Suyash Dwivedi </a>"
+ },
+ "t709": {
+  "q": "Hot glue gun",
+  "file": "Stanley-Hot-Glue-Gun-GR35K.jpg",
+  "license": "Public domain",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Evan-Amos\" title=\"User:Evan-Amos\">Evan-Amos</a>"
+ },
+ "t710": {
+  "q": "Gantt chart",
+  "file": "Gantt chart örnek.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Arataysu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Arataysu (page does not exist)\">Arataysu</a>"
+ },
+ "t711": {
+  "q": "Wood workshop school",
+  "file": "Workshop, Coppicewood College, Pan-teg Wood - geograph.org.uk - 8266541.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/121191\">M J Roscoe</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedi"
+ },
+ "t712": {
+  "q": "Plywood",
+  "file": "Plywood.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Rotor_DB\" class=\"extiw\" title=\"wikipedia:User:Rotor DB\">Rotor DB</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wi"
+ },
+ "t713": {
+  "q": "PLA filament",
+  "file": "PLA White filament.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Gary C Martin"
+ },
+ "t714": {
+  "q": "Multimeter",
+  "file": "2017 Cyfrowy miernik uniwersalny.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>"
+ },
+ "t715": {
+  "q": "Caliper",
+  "file": "Messschieber.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:ArtMechanic\" title=\"User:ArtMechanic\">ArtMechanic</a>"
+ },
+ "t800": {
+  "q": "Scratch programming blocks",
+  "file": "Scratch 3.0 editor.png",
+  "license": "CC BY-SA 2.0",
+  "artist": "Screenshot is own work, Scratch is by MIT and other contributors"
+ },
+ "t801": {
+  "q": "BBC micro:bit LED",
+  "file": "Bayduino-Prototype.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Elvis_untot\" title=\"User:Elvis untot\">Elvis untot</a>"
+ },
+ "t802": {
+  "q": "Algorithm flowchart",
+  "file": "Imperialist-competitive-algorithm-flowchart-bg.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "<ul><li>Original author: <a href=\"//commons.wikimedia.org/w/index.php?title=User:Icasite&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Icasite (page does not exist)\">Icasite</a></li>\n<li>Auth"
+ },
+ "t803": {
+  "q": "Robot mBot",
+  "file": "Toyota Robot at Toyota Kaikan.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": ""
+ },
+ "t804": {
+  "q": "Lego Mindstorms",
+  "file": "Lego Mindstorms Nxt-FLL.jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/34034335@N00\">Eirik Refsdal</a> from Trondheim, NORWAY"
+ },
+ "t805": {
+  "q": "Ada Lovelace portrait",
+  "file": "Ada Lovelace portrait.jpg",
+  "license": "Public domain",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Edward_Chalon\" class=\"extiw\" title=\"w:en:Alfred Edward Chalon\"><span title=\"Swiss-born British portrait painter (1780–1860)\">Alfred Edward Chalon<"
+ },
+ "t806": {
+  "q": "Grace Hopper",
+  "file": "Commodore Grace M. Hopper, USN (covered).jpg",
+  "license": "Public domain",
+  "artist": "James S. Davis"
+ },
+ "t807": {
+  "q": "First computer bug moth",
+  "file": "First Computer Bug, 1947.jpg",
+  "license": "Public domain",
+  "artist": "Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988."
+ },
+ "t808": {
+  "q": "Punched card loom Jacquard",
+  "file": "Complicated hand-loom for silk weaving, Kanchipuram, Tamil Nadu.jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/56796376@N00\">McKay Savage</a>"
+ },
+ "t809": {
+  "q": "ENIAC",
+  "file": "ENIAC capacitors.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "own picture"
+ },
+ "t810": {
+  "q": "Python code",
+  "file": "Python Code.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Thraea19&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Thraea19 (page does not exist)\">Thraea19</a>"
+ },
+ "t811": {
+  "q": "Arduino IDE",
+  "file": "Arduino IDE - Blink.png",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Cedar101&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Cedar101 (page does not exist)\">Cedar101</a>"
+ },
+ "t812": {
+  "q": "Thymio robot",
+  "file": "Thymio 1 2 - 20.01.2026 J.V. 1.jpg",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Onibi1999&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Onibi1999 (page does not exist)\">Onibi1999</a>"
+ },
+ "t813": {
+  "q": "Line following robot",
+  "file": "Line following robot final product.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Gsparr86&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Gsparr86 (page does not exist)\">Gsparr86</a>"
+ },
+ "t814": {
+  "q": "Traffic light model",
+  "file": "LED traffic light on red.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<p><a href=\"//commons.wikimedia.org/wiki/User:Kevin_Payravi\" title=\"User:Kevin Payravi\">Kevin Payravi</a><br>\n</p>\n<span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/User_talk:Kevin_Payravi\""
+ },
+ "t815": {
+  "q": "Keyboard",
+  "file": "Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:W.carter\" title=\"User:W.carter\">W.carter</a>"
+ },
+ "machine_shop_01": {
+  "file": "machine_shop_01",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "machine_shop_02": {
+  "file": "machine_shop_02",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "machine_shop_03": {
+  "file": "machine_shop_03",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "artist_workshop": {
+  "file": "artist_workshop",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "industrial_workshop_foundry": {
+  "file": "industrial_workshop_foundry",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "workshop": {
+  "file": "workshop",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "small_workshop": {
+  "file": "small_workshop",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "old_depot": {
+  "file": "old_depot",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "photo_studio_01": {
+  "file": "photo_studio_01",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "school_hall": {
+  "file": "school_hall",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ },
+ "modern_buildings": {
+  "file": "modern_buildings",
+  "license": "CC0",
+  "artist": "Poly Haven"
+ }
+}
