@@ -43,6 +43,10 @@ for q in ARTQ["panos"]:
         print(k, q, p["title"][:60]); k2 += 1
         if k2 >= 2: break
     time.sleep(0.3)
+try:
+    L=json.loads(get("https://api.polyhaven.com/assets?t=hdris&c=indoor"))
+    os.makedirs("medias/cand",exist_ok=True); json.dump({k:{"cat":v.get("categories")} for k,v in L.items()},open("medias/cand/ph_indoor.json","w"))
+except Exception as e: print("phlist",e)
 for hname in ARTQ["ph"]:
     try:
         f = json.loads(get("https://api.polyhaven.com/files/" + hname)); url = f.get("tonemapped", {}).get("url")
