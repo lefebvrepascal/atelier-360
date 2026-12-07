@@ -1,11 +1,25 @@
 mkdir -p medias/athena3d && cd medias/athena3d
 UA="Mozilla/5.0 (X11; Linux x86_64) Atelier360-medias/1.0"
-for q in athena athene "athena+hoved" "kvindehoved" "hoved+marmor" "Lindos+hoved" "gudinde"; do
-  curl -sL --max-time 60 -A "$UA" "https://samlinger.natmus.dk/search?query=$q&type=3d" -o "s_$q.html"
-  curl -sL --max-time 60 -A "$UA" "https://samlinger.natmus.dk/search?query=$q" -o "t_$q.html"
-done
-for f in *.html; do echo "== $f"; grep -oE '/as/asset/[0-9]+' "$f" | sort -u | head -40 | tr '\n' ' '; echo; done
-for id in $(cat *.html | grep -oE '/as/asset/[0-9]+' | grep -oE '[0-9]+' | sort -u | head -80); do
-  curl -sL --max-time 30 -A "$UA" "https://samlinger.natmus.dk/as/asset/$id" -o p.html
-  t=$(grep -oE '<title>[^<]*' p.html | head -1); g=$(grep -oE '[0-9A-Za-z_-]+\.glb' p.html | head -1); echo "$id | $t | $g"
-done > liste.txt; cat liste.txt
+curl -sL --max-time 120 -A "$UA" "https://api.smk.dk/api/v1/art/search/?keys=athena&offset=0&rows=60&lang=en" -o smk_athena.json
+curl -sL --max-time 120 -A "$UA" "https://api.smk.dk/api/v1/art/search/?keys=athena%20hope&offset=0&rows=20&lang=en" -o smk_hope.json
+python3 - <<'P'
+import json,re
+for f in ["smk_athena.json","smk_hope.json"]:
+    d=json.load(open(f)); print(f, d.get("found"))
+    for it in d.get("items",[]):
+        t=(it.get("titles") or [{}])[0].get("title"); s3=it.get("files_3d") or []
+        print(it.get("object_number"), "|", t, "|", [x.get("url") if isinstance(x,dict) else x for x in s3][:4], "|", it.get("rights"))
+P
+URL=$(python3 - <<'P'
+import json
+for f in ["smk_hope.json","smk_athena.json"]:
+    for it in json.load(open(f)).get("items",[]):
+        t=((it.get("titles") or [{}])[0].get("title") or "").lower()
+        if "hope" in t and "head" in t or "farnese" in t:
+            for x in it.get("files_3d") or []:
+                u=x.get("url") if isinstance(x,dict) else x
+                if u: print(u); raise SystemExit
+P
+)
+echo "URL=$URL"
+[ -n "$URL" ] && curl -sL --max-time 900 -A "$UA" -o head_hope.bin "$URL"; ls -la; file *

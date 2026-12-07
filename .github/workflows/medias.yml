@@ -9,4 +9,4 @@ jobs:
       - run: bash outils_tmp/fetch_athena3d.sh
       - run: |
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git checkout --orphan medias-revolution-360-out42 && git rm -rq --cached . && git add medias && git commit -qm "médias" && git push -f origin medias-revolution-360-out42
+          git checkout --orphan medias-revolution-360-out43 && git rm -rq --cached . && git add medias && git commit -qm "médias" && git push -f origin medias-revolution-360-out43
