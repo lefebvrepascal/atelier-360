@@ -1,0 +1,9 @@
+HTTP/2 200 
+content-type: model/gltf+binary
+date: Mon, 07 Dec 2026 11:17:56 GMT
+server: Microsoft-IIS/10.0
+set-cookie: ARRAffinity=48acf0709bf403e3643c99eaa23898057d24fe295bd6cb60b811b2a4ff6a671a;Path=/;HttpOnly;Secure;Domain=samlinger.natmus.dk
+set-cookie: ARRAffinitySameSite=48acf0709bf403e3643c99eaa23898057d24fe295bd6cb60b811b2a4ff6a671a;Path=/;HttpOnly;SameSite=None;Secure;Domain=samlinger.natmus.dk
+strict-transport-security: max-age=2592000
+x-powered-by: ASP.NET
+
