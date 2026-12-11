@@ -8,3 +8,4 @@ for u in "$S/" "$S/cours/auschwitz-birkenau-comprendre-et-transmettre/" "$S/cour
 echo "== cartes"; curl -s "$S/" | grep -o 'class="card"' | wc -l
 curl -s "$S/" | grep -o 'href="cours/auschwitz[^"]*"'
 } > medias/check.txt 2>&1
+{ echo "== scenes"; curl -s "https://atelier360-sacre-coeur.netlify.app/cours/auschwitz-birkenau-comprendre-et-transmettre/" | grep -o 'Monowitz : le travail forc\|Auschwitz I, le camp principal\|Les traces et la m' | sort | uniq -c; curl -s https://atelier360-sacre-coeur.netlify.app/ | grep -o '8 scènes · environ [0-9]* min' ; } >> medias/check.txt 2>&1
