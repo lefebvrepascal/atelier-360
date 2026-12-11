@@ -1,0 +1,37 @@
+== https://atelier360-sacre-coeur.netlify.app/
+200 3085179
+== https://atelier360-sacre-coeur.netlify.app/cours/auschwitz-birkenau-comprendre-et-transmettre/
+200 20667337
+== https://atelier360-sacre-coeur.netlify.app/cours/auschwitz-birkenau-comprendre-et-transmettre/audio/voix.js
+200 17833
+content-length: 17833
+== https://atelier360-sacre-coeur.netlify.app/cours/la-seconde-guerre-mondiale-une-guerre-d-aneantisse/
+200 14944760
+== https://atelier360-sacre-coeur.netlify.app/lib/aframe.min.js
+200 1405376
+content-length: 1405376
+== https://atelier360-medias.netlify.app/auschwitz-birkenau-comprendre-et-transmettre/ausch-temoins-360-zj2v.mp4
+200 24559104
+access-control-allow-origin: *
+content-length: 24559104
+== https://atelier360-medias.netlify.app/auschwitz-birkenau-comprendre-et-transmettre/ausch-memoire-360-edsu.mp4
+200 9838235
+access-control-allow-origin: *
+content-length: 9838235
+== https://atelier360-medias.netlify.app/la-seconde-guerre-mondiale-une-guerre-d-aneantisse/ww2-archives-360-wvt7.mp4
+200 79502255
+access-control-allow-origin: *
+content-length: 79502255
+== https://atelier360-medias.netlify.app/asr/
+404 3449
+access-control-allow-origin: *
+== cartes
+77
+href="cours/auschwitz-birkenau-comprendre-et-transmettre/"
+== scenes
+      2 Auschwitz I, le camp principal
+      1 Les traces et la m
+      1 Monowitz : le travail forc
+8 scènes · environ 93 min
+8 scènes · environ 93 min
+8 scènes · environ 73 min
