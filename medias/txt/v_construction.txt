@@ -1,0 +1,11 @@
+lang de
+[    0.0     9.8] 1940 verwandeln die Deutschen eine ehemalige Kaserne in das KZ Auschwitz. Doch dieses später
+[    9.8    15.3] sogenannte Stammlager ist nur der Anfang. 47 Nebenlager entstehen. Auch dort kommen
+[   15.3    18.0] tausende Arbeitsklaven für die SS zum Einsatz.
+[   18.0    28.0] 3 km vom Stammlager entfernt entsteht ab Oktober 1941 Auschwitz-Birkenau, Auschwitz 2. Ursprünglich
+[   28.0    32.9] als riesiges Kriegsgefangenenlager geplant, wird es bald zum zentralen Ort für die Ermordung
+[   32.9    39.3] europäischer Juden. Es gibt getrennte Lagerbereiche für Frauen und Männer. Allein rund 30 Baracken
+[   39.3    45.6] dienen zur Aufbewahrung des Besitzes der Opfer. Den Ankommenen wird alles abgenommen, zur Wiederverwertung.
+[   45.6    52.9] Es gibt vier Krematorien mit Gaskammern. Ungefähr 900.000 Menschen werden in Birkenau
+[   52.9    54.8] sofort nach ihrer Ankunft ermordet.
+[   54.8    61.8] 3 km vom Stammlager entfernt entsteht ab Oktober 1941 Auschwitz-Birkenau, Auschwitz 2. Ursprünglich

@@ -1,0 +1,7 @@
+lang de
+[    0.0     5.0] Auschwitz-Birkenau war mit einem tödlichen Elektrozaun gegen Ausbruchsversuche gesichert.
+[    5.0     9.0] Da Heftlinge aus Arbeitskommandos ihren Peinigern dennoch immer wieder entkamen,
+[    9.0    13.0] gab es noch eine äußere SS-Postenkette ohne Zaun.
+[   13.0    15.0] Sie war in der Regel nur tagsüber bewacht.
+[   15.0    19.0] Entkamen-Heftlinge dennoch blieb sie drei Tage lang auch nachts besetzt,
+[   19.0    23.0] während SS-Kommandos mit Spürhunden die Gegend durchsuchten.

@@ -1,0 +1,47 @@
+lang fr
+[    0.0    10.7] Alors la vie de tous les jours dans le camp, d'abord le réveil du matin, alors le camp
+[   10.7    22.8] était immense, il y avait, on était je pense en mille dans le camp, Birkenau en particulier,
+[   22.8    23.8] c'était immense.
+[   23.8    31.1] Là, on prenait connaissance que Birkenau en particulier, c'était pas un lieu de repos.
+[   31.1    38.5] D'abord les journées étaient très longues, le bout quatre heures, cinq heures du matin,
+[   38.5    46.1] le soir des fois, d'abord dix heures, parce que sur 2300, il en manquait un, il fallait
+[   46.1    50.2] le retrouver à l'appel du soir, il fallait le retrouver, donc tant qu'on ne l'avait
+[   50.2    51.6] pas retrouvé, on restait debout.
+[   51.6    60.6] Et c'est arrivé qu'on a passé des nuits, parce qu'ils n'avaient pas retrouvé
+[   60.6    65.1] celui qui manquait, ou ceux qui manquaient, qui s'étaient cachés, ou il y en a qui
+[   65.1    71.2] avaient réussi à s'évader, etc., et jusqu'au lendemain matin, on restait
+[   71.2    72.2] debout.
+[   72.2    78.0] L'été, aussi l'hiver, et nous sommes au Silesie, les hivers sont très froids,
+[   78.0    84.4] la neige, etc., c'était donc terrible et on y laissait des hommes.
+[   84.4    89.4] La journée, elle commençait à quatre, cinq heures du matin, il y avait un premier
+[   89.4    96.8] appel, on nous distribuait une, ils appelaient ça de l'herbata, du thé, je ne sais
+[   96.8   100.6] pas quoi, une espèce de flotte dans la gamelle qu'il ne fallait surtout pas
+[  100.6   108.4] perdre, et qu'on ne pouvait jamais l'avoir, et on avait ça à bavaler, et après on partait
+[  108.4   109.4] au travail.
+[  109.4   116.8] Oui, on le faisait, on se retrouvait trois ou quatre, pour essayer de discuter, il
+[  116.8   120.6] y avait un gars qui était un peu plus responsable, on essayait de discuter, qu'est-ce
+[  120.6   128.0] qu'on peut faire, enfin, on essayait de prendre des mesures, pour essayer de se
+[  128.1   139.1] battre, mais c'était quasiment impossible, parce qu'il y avait un chef de chambre pour
+[  139.1   146.1] l'ISSE, par exemple, qui avait été fabriqué pour ne pas se laisser faire, il y avait
+[  146.1   152.4] les chefs de bâtiments, il y avait tout cela, et puis il y avait aussi, sur le
+[  152.4   158.3] plan du travail, les chefs de chantier, les chefs d'équipe, qui étaient eux aussi
+[  158.3   164.9] des portées, un certain nombre d'Allemands, aussi beaucoup de Polonais, très beaucoup
+[  164.9   171.9] de Polonais, et c'était très difficile, c'était très dur, parce qu'on en prenait
+[  171.9   176.8] des coups, et c'était vraiment, tout au départ, on s'est dit, on ne va pas
+[  176.8   179.6] falloir se laisser faire, et puis on s'est vite rendu compte qu'il n'y avait
+[  179.6   185.0] pas d'autre solution que de se laisser faire, parce que c'était tellement terrible,
+[  185.0   190.3] la vie, la mort, vous savez, mais c'était très difficile de s'organiser, entre nous,
+[  190.3   197.5] c'était très difficile de s'organiser, parce qu'on était très dispersés, le groupe
+[  197.5   201.7] des Français qu'on était, on avait été très dispersés, parce qu'on avait
+[  201.7   206.2] été arrêtés comme résistants, comme militants politiques, etc., et quand on est
+[  206.3   212.7] arrivés là-bas, tout ça, ça suivait, ils savaient ce qu'ils recevaient, et comme
+[  212.7   216.1] ça n'avait rien à voir avec le camp de Compiègne, le camp de Compiègne, on avait
+[  216.1   224.6] une activité, on se battait, on discutait, on parlait, mais là-haut, on était beaucoup
+[  224.6   229.9] plus séparés, etc., et puis avec les chefs de bloc, les francs-arbitres, les
+[  229.9   233.8] chefs d'équipe, les chefs de chantier, les capots, tout ça, c'était extrêmement
+[  233.9   237.9] difficile, parce qu'ils avaient la baguette facile. Ah non, non, non, non, on n'était
+[  237.9   241.5] pas forcément entre Français, c'est arrivé qu'on se retrouvait à être deux ou trois
+[  241.5   249.2] Français parmi 150 ou 200 gars, et le plus grand nombre, c'était surtout des
+[  249.2   255.4] Polonais qui ne nous étaient pas très favorables, il y avait aussi des Allemands,
+[  255.4   259.3] s'ils appelaient des Reichsdeutsch, des Allemands qui avaient été arrêtés
+[  259.3   262.7] pour des raisons politiques le plus souvent et qui s'étaient retrouvés là.

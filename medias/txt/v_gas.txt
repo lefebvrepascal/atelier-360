@@ -1,0 +1,17 @@
+lang de
+[    0.0    10.0] In Auschwitz-Birkenau ist ab März 1943 die erste von vier großen Mordanlagen in Betrieb.
+[   10.0    15.2] Die Abläufe in diesen neu geschaffenen mit Gaskammern ausgestatteten Krematorien Nummer
+[   15.2    18.1] 2 bis 5 sind bis ins Detail ausgeklügelt.
+[   18.1    24.7] Im Entkleidungsraum müssen sich die Opfer ausziehen, angeblich zum Duschen.
+[   24.7    27.1] Numerierte Haken an der Wand dienen der Täuschung.
+[   27.7    32.8] Die Opfer sollen sich ihre Nummer merken, um die Kleider wiederzufinden.
+[   32.8    35.7] Danach geht es in den angeblichen Duschraum.
+[   35.7    38.5] Er misst rund 210 Quadratmeter.
+[   38.5    42.8] Über 1600 Menschen werden hier nach und nach hineingetrieben.
+[   42.8    47.3] So viele, dass sie sich kaum mehr bewegen können.
+[   47.3    50.6] Die Blechduschköpfe an der Decke sind Attrappe.
+[   50.6    57.0] Entscheidend sind die mehrfach umgitterten Käfige, die vom Boden zu einer Luke in der Decke reichen.
+[   57.0    60.0] Es sind Einwurfschächte für das Zyklon B.
+[   62.6    68.4] Ein SS-Mann schüttet das Zyklon B, ein Ungeziefermittel durch die Dachluke.
+[   68.4    73.0] Aus dem Granulat treten sofort giftige Blausäuredämpfe aus.
+[   73.0    77.8] Was folgt, ist ein bis zu 15-minütiger, qualvoller Todeskampf.
