@@ -1,0 +1,37 @@
+== https://atelier360-sacre-coeur.netlify.app/
+200 3085181
+== https://atelier360-sacre-coeur.netlify.app/cours/auschwitz-birkenau-comprendre-et-transmettre/
+200 32134369
+== https://atelier360-sacre-coeur.netlify.app/cours/auschwitz-birkenau-comprendre-et-transmettre/audio/voix.js
+200 21777
+content-length: 21777
+== https://atelier360-sacre-coeur.netlify.app/cours/la-seconde-guerre-mondiale-une-guerre-d-aneantisse/
+200 14944760
+== https://atelier360-sacre-coeur.netlify.app/lib/aframe.min.js
+200 1405376
+content-length: 1405376
+== https://atelier360-medias.netlify.app/auschwitz-birkenau-comprendre-et-transmettre/ausch-temoins-360-zj2v.mp4
+200 24559104
+access-control-allow-origin: *
+content-length: 24559104
+== https://atelier360-medias.netlify.app/auschwitz-birkenau-comprendre-et-transmettre/ausch-memoire-360-edsu.mp4
+200 9838235
+access-control-allow-origin: *
+content-length: 9838235
+== https://atelier360-medias.netlify.app/la-seconde-guerre-mondiale-une-guerre-d-aneantisse/ww2-archives-360-wvt7.mp4
+200 79502255
+access-control-allow-origin: *
+content-length: 79502255
+== https://atelier360-medias.netlify.app/asr/
+404 3449
+access-control-allow-origin: *
+== cartes
+77
+href="cours/auschwitz-birkenau-comprendre-et-transmettre/"
+== scenes
+      1 Dans une baraque
+      1 Le Monument international et la m
+      1 Le block 11 et le mur
+      3 Le camp des femmes
+11 scènes · environ 119 min
+11 scènes · environ 103 min
