@@ -9,7 +9,7 @@ def url(title):
     return list(json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"].values())[0]["imageinfo"][0]["url"]
 V = {"v_ducastel00": ("06 Everyday life at Auschwitz-Birkenau (Lucien Ducastel).webm", "fr", "medium"),
      "v_construction": ("So wurde das KZ Auschwitz gebaut (CC BY 4.0).webm", "de", "small"), "v_selektion": ("Selektion in Auschwitz.webm", "de", "small"),
-     "v_posten": ("Die Postenkette in Auschwitz-Birkenau.webm", "de", "small"), "v_tower": ("Birkenau from the Guard Tower.webm", None, "small"),
+     "v_posten": ("Die Postenkette in Auschwitz-Birkenau.webm", "de", "small"),
      "v_gas": ("Die Gaskammern in Auschwitz-Birkenau.webm", "de", "small")}
 os.makedirs("medias/txt", exist_ok=True)
 from faster_whisper import WhisperModel
