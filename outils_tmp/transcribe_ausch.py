@@ -18,7 +18,9 @@ for k, (t, lang, size) in V.items():
     open(f"/tmp/{k}.webm", "wb").write(get(url(t)))
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"/tmp/{k}.webm", "-vn", "-ac", "1", "-ar", "16000", f"/tmp/{k}.wav"], check=True)
     if size not in M: M[size] = WhisperModel(size, device="cpu", compute_type="int8")
-    segs, inf = M[size].transcribe(f"/tmp/{k}.wav", language=lang, vad_filter=False, beam_size=5)
+    import wave, numpy as np
+    with wave.open(f"/tmp/{k}.wav") as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+    segs, inf = M[size].transcribe(a, language=lang, vad_filter=False, beam_size=5)
     with open(f"medias/txt/{k}.txt", "w") as f:
         f.write(f"lang {inf.language}\n")
         for s in segs: f.write(f"[{s.start:7.1f} {s.end:7.1f}] {s.text.strip()}\n")
