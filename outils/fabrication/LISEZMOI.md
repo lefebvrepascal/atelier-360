@@ -77,6 +77,30 @@ pip install -q --break-system-packages piper-tts playwright rdkit pillow numpy s
 npm pack -q jszip@3.10.1 && tar xzf jszip-3.10.1.tgz   # JSZIP=package/dist/jszip.min.js
 ```
 Après publication d'un cours : `git -C site add -A && git -C site commit -m "…" && git -C site push origin HEAD:site-publie` (idem pour `medias` si des vidéos ont été ajoutées), puis mise en ligne des deux dossiers avec l'outil Netlify (déploiement par envoi du dossier), vérification, et mise à jour de la demande (`statut`, `lien`, `note`) avec l'outil de base de données de l'artefact.
+
+**Mise en ligne quand les dossiers sont trop lourds.** Envoyer le dossier entier (690 Mo pour les vidéos, 920 Mo pour les cours) échoue avec l'outil Netlify (« 500 Internal Server Error », décembre 2026). On envoie à la place un dossier qui ne contient qu'un `netlify.toml` : Netlify copie lui-même la branche du dépôt public pendant la construction. Il faut donc pousser les branches `site-publie` et `site-medias` **avant** la mise en ligne.
+- Vidéos (`atelier360-medias`) :
+```
+[build]
+  publish = "out"
+  command = "git clone -q --depth 1 --single-branch -b site-medias https://github.com/lefebvrepascal/atelier-360 out && rm -rf out/.git out/netlify.toml"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Headers = "Range"
+    Access-Control-Expose-Headers = "Content-Length, Content-Range, Accept-Ranges"
+    Cache-Control = "public, max-age=604800"
+```
+- Cours (`atelier360-sacre-coeur`) :
+```
+[build]
+  publish = "out"
+  command = "git clone -q --depth 1 --single-branch -b site-publie https://github.com/lefebvrepascal/atelier-360 out && rm -rf out/.git out/.netlify out/netlify.toml"
+```
+Les en-têtes CORS doivent figurer dans ce `netlify.toml` : celui de la branche n'est pas lu. Lancer l'outil Netlify (`deploy-site`) depuis le dossier qui contient ce seul fichier.
+
+**Vérification en ligne.** La machine de fabrication ne peut pas joindre les sites Netlify. Faire la vérification avec le workflow GitHub (`curl` des pages et des vidéos, résultat sur une branche `…-outN`).
 Un cours par exécution au maximum, pour rester dans la durée d'une session ; laisser les autres demandes « en attente ».
 
 ## Règle à respecter si le lecteur est modifié
