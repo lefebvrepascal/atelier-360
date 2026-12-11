@@ -6,7 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: bash outils_tmp/check_ausch.sh
+      - run: pip install pillow
+      - run: python3 outils_tmp/search_ausch.py
       - run: |
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git checkout --orphan medias-revolution-360-out50 && git rm -rq --cached . && git add medias && git commit -qm "médias" && git push -f origin medias-revolution-360-out50
+          git checkout --orphan medias-revolution-360-out51 && git rm -rq --cached . && git add medias && git commit -qm "médias" && git push -f origin medias-revolution-360-out51

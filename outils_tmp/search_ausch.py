@@ -4,14 +4,7 @@ def get(url):
     for k in range(4):
         try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300).read()
         except Exception as e: print("retry", url[:80], e); time.sleep(5 * (k + 1))
-Q = {"pano": ["Auschwitz equirectangular", "Birkenau equirectangular", "Auschwitz 360 panorama", "Birkenau 360 panorama", "Auschwitz Kugelpanorama", "Birkenau Kugelpanorama",
-  "Auschwitz spherical panorama", "Oświęcim equirectangular", "Auschwitz panorama", "Birkenau panorama", "KL Auschwitz 360"],
- "img": ["Auschwitz Album", "Birkenau ramp selection 1944", "Birkenau gate", "Arbeit macht frei Auschwitz", "Birkenau barracks interior", "Birkenau wooden barracks",
-  "Auschwitz liberation 1945 children", "Auschwitz Birkenau map", "Auschwitz deportation map", "Birkenau International Monument", "Birkenau crematorium ruins",
-  "Auschwitz Block 11", "Auschwitz Death Wall", "Auschwitz exhibition shoes", "Auschwitz exhibition suitcases", "Simone Veil", "Primo Levi", "Birkenau railway wagon memorial",
-  "Auschwitz watchtower fence", "Auschwitz Birkenau aerial photograph 1944", "Birkenau Sauna", "Auschwitz prisoner uniform", "Auschwitz Memorial visitors", "Ginette Kolinka", "Birkenau women barracks"],
- "audio": ["Auschwitz filetype:audio", "Kaddish filetype:audio", "El male rachamim filetype:audio", "Holocaust survivor testimony filetype:audio", "Holocaust filetype:audio"],
- "video": ["Auschwitz filetype:video", "Birkenau filetype:video", "Holocaust memorial filetype:video", "Auschwitz liberation filetype:video"]}
+Q = json.load(open("outils_tmp/search_q.json"))
 os.makedirs("medias/thumbs", exist_ok=True); out = {}
 for kind, qs in Q.items():
     for q in qs:
